@@ -208,6 +208,7 @@
   'use strict';
   var API = 'https://hbosxvmprhzrheilwwfv.supabase.co/functions/v1';
   var orderId = new URLSearchParams(location.search).get('order') || '';
+  var orderKey = new URLSearchParams(location.search).get('k') || ''; // the order's key (22 Dec 2026)
   var body = document.getElementById('body');
 
   i18n.apply();
@@ -244,7 +245,7 @@
     fetch(API + '/order-status', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ order_id: orderId })
+      body: JSON.stringify({ order_id: orderId, key: orderKey })
     }).then(function (r) {
       return r.json().then(function (d) { return { ok: r.ok, d: d }; });
     }).then(function (r) {
