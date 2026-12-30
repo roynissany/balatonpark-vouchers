@@ -22,7 +22,7 @@
   [hidden]{display:none!important}
   body{margin:0;touch-action:manipulation;background:var(--ink);color:var(--text);
     font-family:Inter,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;
-    overflow-x:hidden;display:flex;flex-direction:column;min-height:100vh}
+    overflow-x:hidden;display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
   a{color:var(--pale)} a:hover{color:var(--text)}
   h1,h2,h3{font-family:var(--cond);font-weight:800;text-transform:uppercase;margin:0}
   input,button{font-family:inherit}
@@ -93,7 +93,7 @@
   .day[aria-pressed=true]{background:#16293F;border:2px solid var(--blue)}
   .day .lab{font-family:var(--cond);font-weight:800;font-size:clamp(24px,5vw,32px);
     line-height:1;text-transform:uppercase;white-space:nowrap}
-  .day .sub{font-size:13px;font-weight:300;color:rgba(245,247,251,.60)}
+  .day .sub{font-size:13px;font-weight:400;color:rgba(245,247,251,.60)}
   .day .tag{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
     color:var(--pale);white-space:nowrap}
   .soon{flex:1 1 180px;display:flex;align-items:center;justify-content:center;
@@ -110,7 +110,7 @@
 
   .note{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;
     background:rgba(66,122,183,.12);border:1px solid rgba(66,122,183,.45)}
-  .note p{margin:0;font-size:14px;font-weight:300;line-height:1.7;color:rgba(245,247,251,.85)}
+  .note p{margin:0;font-size:14px;font-weight:400;line-height:1.7;color:rgba(245,247,251,.85)}
   .err{padding:12px 15px;background:rgba(217,96,79,.13);border:1px solid rgba(217,96,79,.3);
     color:#F0A99D;font-size:14px;line-height:1.55}
   .err[hidden]{display:none}
@@ -269,7 +269,7 @@
       '<input id="code" type="text" inputmode="latin" autocomplete="off" spellcheck="false" placeholder="BPC-XXXX-XXXX">' +
       '<p class="err" id="e1" hidden></p>' +
       '<button type="button" class="go lift" id="goBtn">' + t('red.continue') + '</button>' +
-      '<p style="margin:20px 0 0;font-size:13px;font-weight:300;line-height:1.7;color:rgba(245,247,251,.60)">' +
+      '<p style="margin:20px 0 0;font-size:13px;font-weight:400;line-height:1.7;color:rgba(245,247,251,.60)">' +
         t('red.lost', { email: emailLink('Lost%20Voucher%20Code', t('red.emailUs')) }) + '</p>');
     view.append(el('p', 'up', t('red.lede')));
     view.firstChild.style.cssText = 'margin:0 0 32px;font-size:17px;font-weight:300;color:rgba(245,247,251,.72)';
@@ -447,7 +447,7 @@
 
     var hint = el('p', null, picked
       ? t('red.hint', { n: plural(left) }) : t('red.hintPickDay'));
-    hint.style.cssText = 'margin:0 0 18px;font-size:14px;font-weight:300;color:rgba(245,247,251,.60)';
+    hint.style.cssText = 'margin:0 0 18px;font-size:14px;font-weight:400;color:rgba(245,247,251,.60)';
     view.append(hint);
 
     var chips = el('div');
@@ -490,7 +490,7 @@
         terms: '<a href="https://www.balatonparkcircuit.com/tc" target="_blank" rel="noopener">' +
                t('common.terms') + '</a>'
       }));
-    foot.style.cssText = 'margin:20px 0 0;font-size:13px;font-weight:300;line-height:1.7;color:rgba(245,247,251,.60)';
+    foot.style.cssText = 'margin:20px 0 0;font-size:13px;font-weight:400;line-height:1.7;color:rgba(245,247,251,.60)';
     view.append(foot);
   }
 
@@ -619,7 +619,7 @@
     } else {
       var back = el('p', 'up d2',
         '<a href="index.html" style="font-weight:500">' + t('red.back') + '</a>');
-      back.style.cssText = 'margin:38px 0 0;font-size:14px;font-weight:300';
+      back.style.cssText = 'margin:38px 0 0;font-size:14px;font-weight:400';
       view.append(back);
     }
   }
@@ -635,7 +635,7 @@
       email: emailLink('Change%20Of%20Date'),
       buy: '<a href="index.html">' + t('red.buyAnother') + '</a>'
     }));
-    p.style.cssText = 'margin:30px 0 0;font-size:14px;font-weight:300;line-height:1.7;color:rgba(245,247,251,.70)';
+    p.style.cssText = 'margin:30px 0 0;font-size:14px;font-weight:400;line-height:1.7;color:rgba(245,247,251,.70)';
     view.append(p);
   }
 
